@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e6">
+  <meta name="description" content="Water Watch e-Portfolio for TK2323 Mobile Programming — Lab 1 to Lab 5, Project 1 and Project 2.">
+  <title>A206714_YURUNHE_RIMANIZA_Project2 · e-Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/water_logo_512.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-head">
+    <div class="shell">
+      <h1>Water Watch <span>e-Portfolio</span></h1>
+      <p>A206714 YU RUNHE · TK2323 Mobile Programming</p>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="work" id="lab1">
+      <div class="media">
+        <img class="phone-shot" src="assets/lab1_ui.png" alt="LAB1 app interface preview">
+      </div>
+      <div class="copy">
+        <h2>LAB1</h2>
+        <p>This was my first Jetpack Compose screen: a static Water Watch layout built with Column, Row and Box. It shows a daily water total, a 60% progress bar, four quick-add buttons and a list of three river readings. The progress bar also taught me how two Boxes can overlap.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/0Q52T7f7kP0" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/lab1" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="lab2">
+      <div class="media">
+        <img class="phone-shot" src="assets/lab2_ui.png" alt="LAB2 app interface preview">
+      </div>
+      <div class="copy">
+        <h2>LAB2</h2>
+        <p>I added two text fields and made the screen respond to input. Typing a station name and water-quality index updates a live preview, and pressing Add New Reading appends the entry to the list. This lab introduced state with mutableStateOf and mutableStateListOf.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/X0SPfYqmqgQ" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/lab2" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="lab3">
+      <div class="media">
+        <img class="phone-shot" src="assets/lab3_ui.png" alt="LAB3 app interface preview">
+      </div>
+      <div class="copy">
+        <h2>LAB3</h2>
+        <p>I restyled the app with Material 3 cards, theme colours and elevation. Each reading card now expands and collapses when tapped, revealing the water-quality range and a short explanation. This showed me how animation can support content instead of decoration.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/l0o9SI0SKgg" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/lab3" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="lab4">
+      <div class="media">
+        <img class="phone-shot" src="assets/lab4_ui.png" alt="LAB4 app interface preview">
+      </div>
+      <div class="copy">
+        <h2>LAB4</h2>
+        <p>I connected four screens — Home, Add, Detail and Summary — with Navigation Compose. The detail route receives only a reading ID, and a single ViewModel keeps the list and form state alive across screens. I also checked that rotating the phone did not lose the data.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/2g9fZciVmKQ" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/lab4" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="lab5">
+      <div class="media multi">
+        <img class="screen-shot" src="assets/lab5_home.png" alt="LAB5 home screen">
+        <img class="screen-shot" src="assets/lab5_summary.png" alt="LAB5 summary screen">
+      </div>
+      <div class="copy">
+        <h2>LAB5</h2>
+        <p>I moved the readings into a Room database. Users and readings are now stored locally, with Entity, DAO and Database classes connected through a repository. Flow keeps the screens updated when data changes, and I verified the rows in Database Inspector.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/ErkuxY0kOzM" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/lab5" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="project1">
+      <div class="media">
+        <img class="phone-shot" src="assets/project1_ui.png" alt="PROJECT1 app interface preview">
+      </div>
+      <div class="copy">
+        <h2>PROJECT1</h2>
+        <p>Water Watch turns one river reading into a clear decision: GOOD, MODERATE or POOR. Five screens share one ViewModel — Home, Input, Analysis, Summary and Detail — and the score rules live in one Grade enum. The app explains the meaning, risk and advice, then builds a short report.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/6fkVaJ0OQ8E" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/project1" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="project2">
+      <div class="media multi">
+        <img class="screen-shot" src="assets/project2_home_weather.png" alt="PROJECT2 home screen with live weather">
+        <img class="screen-shot" src="assets/project2_new_reading.png" alt="PROJECT2 new reading screen">
+        <img class="screen-shot" src="assets/project2_community.png" alt="PROJECT2 community board">
+      </div>
+      <div class="copy">
+        <h2>PROJECT2</h2>
+        <p>Project 2 adds Room persistence, Firebase Firestore community sharing, GPS location, live Open-Meteo weather, camera and gallery photos, and an exportable JSON backup. It now opens with a login, supports search and grade filters, and shows a live community board. I also added reliability fixes such as deleting photo files with their readings and guarding against double saves.</p>
+        <div class="actions">
+          <a class="btn video" href="https://youtu.be/UI85n_OwLKA" target="_blank" rel="noopener noreferrer">Video</a>
+          <a class="btn code" href="https://github.com/Muuuuna/WaterWatch-ePortfolio/tree/main/project2" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
