@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Validation for one shared reading (keeps junk data out of the public board).
+    function validReading(d) {
+      return d.keys().hasAll(['station', 'score', 'note', 'userName', 'createdAt'])
+        && d.station is string && d.station.size() > 0 && d.station.size() <= 60
+        && d.score is number && d.score >= 0 && d.score <= 100
+        && d.note is string && d.note.size() <= 500
+        && d.userName is string && d.userName.size() <= 40
+        && d.createdAt is number;
+    }
+
+    match /community_readings/{docId} {
+      allow read: if true;                                  // everyone can see the board
+      allow create: if validReading(request.resource.data); // only well-formed documents
+      allow update, delete: if false;                        // nobody can edit/delete shared readings
+    }
+  }
+}
